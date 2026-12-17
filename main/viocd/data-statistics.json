@@ -1,0 +1,65 @@
+{
+  "train": {
+    "samples": 4387,
+    "lengths": {
+      "text": {
+        "min_tokens": 1,
+        "max_tokens": 256,
+        "mean_tokens": 31.653293822657854,
+        "truncated_samples": 1,
+        "unknown_tokens": 0,
+        "tokens_after_truncation": 138861,
+        "unknown_rate": 0.0
+      }
+    },
+    "labels": {
+      "mobile": 363,
+      "app": 1613,
+      "fashion": 1368,
+      "cosmetic": 1043
+    },
+    "invalid_bio_transitions": 0
+  },
+  "dev": {
+    "samples": 548,
+    "lengths": {
+      "text": {
+        "min_tokens": 1,
+        "max_tokens": 95,
+        "mean_tokens": 32.56204379562044,
+        "truncated_samples": 0,
+        "unknown_tokens": 250,
+        "tokens_after_truncation": 17844,
+        "unknown_rate": 0.014010311589329747
+      }
+    },
+    "labels": {
+      "fashion": 156,
+      "app": 203,
+      "mobile": 54,
+      "cosmetic": 135
+    },
+    "invalid_bio_transitions": 0
+  },
+  "test": {
+    "samples": 549,
+    "lengths": {
+      "text": {
+        "min_tokens": 1,
+        "max_tokens": 293,
+        "mean_tokens": 31.903460837887067,
+        "truncated_samples": 1,
+        "unknown_tokens": 274,
+        "tokens_after_truncation": 17476,
+        "unknown_rate": 0.015678644998855573
+      }
+    },
+    "labels": {
+      "fashion": 159,
+      "app": 194,
+      "cosmetic": 150,
+      "mobile": 46
+    },
+    "invalid_bio_transitions": 0
+  }
+}

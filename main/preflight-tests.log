@@ -1,0 +1,135 @@
+{"event": "start", "task": "phoner", "next_epoch": 0, "config": {"task": "phoner", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 16, "max_epochs": 1, "patience": 10, "warmup": 1000, "max_tgt_len": 8, "data_sha256": {"train": "184197147e72f60ac8f0f156ead5d82be08ee2401cfb3ecea099f9aecf1280c7", "dev": "184197147e72f60ac8f0f156ead5d82be08ee2401cfb3ecea099f9aecf1280c7", "test": "184197147e72f60ac8f0f156ead5d82be08ee2401cfb3ecea099f9aecf1280c7"}}}
+{"event": "epoch", "task": "phoner", "epoch": 0, "train_loss": 1.5055444240570068, "dev": {"f1": 0.6666666666666666, "precision": 0.5, "recall": 1.0}, "best_score": 0.6666666666666666, "patience": 0, "seconds": 0.21036555900036547, "learning_rate": 2.23606797749979e-05}
+{"event": "finished", "task": "phoner", "best_epoch": 0, "scores": {"f1": 0.6666666666666666, "precision": 0.5, "recall": 1.0}}
+{"event": "start", "task": "phomt", "next_epoch": 0, "config": {"task": "phomt", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 32, "max_epochs": 1, "patience": 5, "warmup": 4000, "max_tgt_len": 8, "evaluation": {"tokenization": "lowercase whitespace; target truncated to 254 tokens plus BOS/EOS", "bleu": "corpus BLEU, smoothing method1, scale 0-1", "meteor": "NLTK exact token alignment; no stemming or synonyms"}, "data_sha256": {"train": "472ec0117f5bf207683a490f345d0864bc84abc03ea838e0dc8978338966611f", "dev": "472ec0117f5bf207683a490f345d0864bc84abc03ea838e0dc8978338966611f", "test": "472ec0117f5bf207683a490f345d0864bc84abc03ea838e0dc8978338966611f"}}}
+  REF : toi thich bau troi
+  HYPO: thich thich thich thich thich thich thich
+  REF : toi thich bau troi
+  HYPO: thich thich thich thich thich thich thich
+{"event": "epoch", "task": "phomt", "epoch": 0, "train_loss": 2.480041742324829, "dev": {"rouge-L": 0.18181818181818182, "meteor": 0.11627906976744187, "bleu": 0.019640732545025654}, "best_score": 0.019640732545025654, "patience": 0, "seconds": 0.03468031800002791, "learning_rate": 2.7950849718747376e-06}
+{"event": "finished", "task": "phomt", "best_epoch": 0, "scores": {"rouge-L": 0.18181818181818182, "meteor": 0.11627906976744187, "bleu": 0.019640732545025654}}
+{"event": "start", "task": "viocd", "next_epoch": 0, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 16, "max_epochs": 1, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 0, "train_loss": 0.6653200387954712, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 0, "seconds": 0.020703065999896353, "learning_rate": 2.23606797749979e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 0, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 16, "max_epochs": 1, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 0, "train_loss": 0.6653200387954712, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 0, "seconds": 0.0137448810000933, "learning_rate": 2.23606797749979e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 1, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 16, "max_epochs": 2, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 1, "train_loss": 0.6650746464729309, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 1, "seconds": 0.013228678999894328, "learning_rate": 3.354101966249685e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 0, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.2, "learning_rate": 1.0, "batch_size": 1, "eval_batch_size": 16, "max_epochs": 2, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 0, "train_loss": 0.9326266348361969, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 0, "seconds": 0.020715288999781478, "learning_rate": 3.354101966249685e-05}
+{"event": "epoch", "task": "viocd", "epoch": 1, "train_loss": 0.5403658747673035, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 1, "seconds": 0.02209565500015742, "learning_rate": 5.5901699437494744e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 0, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.2, "learning_rate": 1.0, "batch_size": 1, "eval_batch_size": 16, "max_epochs": 1, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 0, "train_loss": 0.9326266348361969, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 0, "seconds": 0.020287415999973746, "learning_rate": 3.354101966249685e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 1, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.2, "learning_rate": 1.0, "batch_size": 1, "eval_batch_size": 16, "max_epochs": 2, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 1, "train_loss": 0.5403658747673035, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 1, "seconds": 0.02333978200022102, "learning_rate": 5.5901699437494744e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+{"event": "start", "task": "viocd", "next_epoch": 0, "config": {"task": "viocd", "seed": 42, "d_model": 8, "head": 2, "layers": 3, "d_ff": 16, "dropout": 0.0, "learning_rate": 1.0, "batch_size": 2, "eval_batch_size": 16, "max_epochs": 1, "patience": 10, "warmup": 1000, "max_tgt_len": 256, "data_sha256": {"train": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "dev": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f", "test": "9b0928bb701b9ca6ae11e7ea19f2282ba7f071efb34dec64ade4287bf10cc18f"}}}
+{"event": "epoch", "task": "viocd", "epoch": 0, "train_loss": 0.6653200387954712, "dev": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}, "best_score": 0.3333333333333333, "patience": 0, "seconds": 0.014686863999941124, "learning_rate": 2.23606797749979e-05}
+{"event": "finished", "task": "viocd", "best_epoch": 0, "scores": {"f1": 0.3333333333333333, "precision": 0.25, "recall": 0.5}}
+test_ner_and_translation_complete_a_real_training_cycle (test_colab_training.ColabTrainingTests.test_ner_and_translation_complete_a_real_training_cycle) ... 
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=1.51]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00,  4.87it/s, loss=1.51]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00,  4.86it/s, loss=1.51]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 520.26it/s]
+
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=2.48]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00, 57.43it/s, loss=2.48]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 66.13it/s]
+ok
+test_rejects_changed_model_configuration_on_resume (test_colab_training.ColabTrainingTests.test_rejects_changed_model_configuration_on_resume) ... 
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=0.665]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00, 126.67it/s, loss=0.665]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 573.46it/s]
+ok
+test_resume_does_not_repeat_completed_epochs (test_colab_training.ColabTrainingTests.test_resume_does_not_repeat_completed_epochs) ... 
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=0.665]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00, 145.64it/s, loss=0.665]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 647.07it/s]
+
+Epoch 1 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 1 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=0.665]
+Epoch 1 - Training: 100%|██████████| 1/1 [00:00<00:00, 155.65it/s, loss=0.665]
+
+Epoch 1 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 1 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 651.80it/s]
+ok
+test_resume_matches_uninterrupted_training_with_dropout (test_colab_training.ColabTrainingTests.test_resume_matches_uninterrupted_training_with_dropout) ... 
+Epoch 0 - Training:   0%|          | 0/2 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/2 [00:00<?, ?it/s, loss=1.21]
+Epoch 0 - Training:  50%|█████     | 1/2 [00:00<00:00, 77.07it/s, loss=0.933]
+Epoch 0 - Training: 100%|██████████| 2/2 [00:00<00:00, 151.57it/s, loss=0.933]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 602.89it/s]
+
+Epoch 1 - Training:   0%|          | 0/2 [00:00<?, ?it/s]
+Epoch 1 - Training:   0%|          | 0/2 [00:00<?, ?it/s, loss=0.327]
+Epoch 1 - Training:  50%|█████     | 1/2 [00:00<00:00, 71.98it/s, loss=0.54]
+Epoch 1 - Training: 100%|██████████| 2/2 [00:00<00:00, 141.04it/s, loss=0.54]
+
+Epoch 1 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 1 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 577.57it/s]
+
+Epoch 0 - Training:   0%|          | 0/2 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/2 [00:00<?, ?it/s, loss=1.21]
+Epoch 0 - Training:  50%|█████     | 1/2 [00:00<00:00, 75.68it/s, loss=0.933]
+Epoch 0 - Training: 100%|██████████| 2/2 [00:00<00:00, 148.92it/s, loss=0.933]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 671.63it/s]
+
+Epoch 1 - Training:   0%|          | 0/2 [00:00<?, ?it/s]
+Epoch 1 - Training:   0%|          | 0/2 [00:00<?, ?it/s, loss=0.327]
+Epoch 1 - Training:  50%|█████     | 1/2 [00:00<00:00, 66.56it/s, loss=0.54]
+Epoch 1 - Training: 100%|██████████| 2/2 [00:00<00:00, 130.64it/s, loss=0.54]
+
+Epoch 1 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 1 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 546.63it/s]
+ok
+test_saves_checkpoint_history_vocabulary_and_test_predictions (test_colab_training.ColabTrainingTests.test_saves_checkpoint_history_vocabulary_and_test_predictions) ... 
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Training:   0%|          | 0/1 [00:00<?, ?it/s, loss=0.665]
+Epoch 0 - Training: 100%|██████████| 1/1 [00:00<00:00, 141.69it/s, loss=0.665]
+
+Epoch 0 - Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Epoch 0 - Evaluating: 100%|██████████| 1/1 [00:00<00:00, 543.66it/s]
+ok
+test_rejects_misaligned_and_empty_sequences (test_phoner_data.PhoNERDataTests.test_rejects_misaligned_and_empty_sequences) ... ok
+test_vocab_does_not_read_held_out_tags_or_words (test_phoner_data.PhoNERDataTests.test_vocab_does_not_read_held_out_tags_or_words) ... ok
+test_attention_dropout_applies_to_probabilities (test_transformer_contracts.TransformerContracts.test_attention_dropout_applies_to_probabilities) ... ok
+test_attention_matches_hand_computed_uniform_mean (test_transformer_contracts.TransformerContracts.test_attention_matches_hand_computed_uniform_mean) ... ok
+test_attention_scales_scores_by_sqrt_head_dimension (test_transformer_contracts.TransformerContracts.test_attention_scales_scores_by_sqrt_head_dimension) ... ok
+test_cuda_forward_backward (test_transformer_contracts.TransformerContracts.test_cuda_forward_backward) ... ok
+test_embeddings_are_scaled_before_adding_positions (test_transformer_contracts.TransformerContracts.test_embeddings_are_scaled_before_adding_positions) ... ok
+test_fully_masked_attention_has_no_value_leakage (test_transformer_contracts.TransformerContracts.test_fully_masked_attention_has_no_value_leakage) ... ok
+test_future_tokens_do_not_change_earlier_translation_logits (test_transformer_contracts.TransformerContracts.test_future_tokens_do_not_change_earlier_translation_logits) ... ok
+test_generate_never_emits_bos_or_pad_before_eos (test_transformer_contracts.TransformerContracts.test_generate_never_emits_bos_or_pad_before_eos) ... ok
+test_generation_limit_does_not_depend_on_source_padding (test_transformer_contracts.TransformerContracts.test_generation_limit_does_not_depend_on_source_padding) ... ok
+test_odd_dimension_positional_encoding (test_transformer_contracts.TransformerContracts.test_odd_dimension_positional_encoding) ... ok
+test_padding_does_not_change_valid_logits_or_loss (test_transformer_contracts.TransformerContracts.test_padding_does_not_change_valid_logits_or_loss) ... ok
+test_position_limit_has_clear_error (test_transformer_contracts.TransformerContracts.test_position_limit_has_clear_error) ... ok
+test_three_layers_shapes_and_backward (test_transformer_contracts.TransformerContracts.test_three_layers_shapes_and_backward) ... ok
+test_exact_translation_and_empty_hypothesis (test_translation_metrics.TranslationMetricTests.test_exact_translation_and_empty_hypothesis) ... ok
+test_rejects_empty_or_unpaired_evaluation (test_translation_metrics.TranslationMetricTests.test_rejects_empty_or_unpaired_evaluation) ... ok
+test_repeated_candidate_tokens_do_not_inflate_meteor_above_one (test_translation_metrics.TranslationMetricTests.test_repeated_candidate_tokens_do_not_inflate_meteor_above_one) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.946s
+
+OK

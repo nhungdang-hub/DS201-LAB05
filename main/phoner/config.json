@@ -1,0 +1,21 @@
+{
+  "task": "phoner",
+  "seed": 42,
+  "d_model": 512,
+  "head": 8,
+  "layers": 3,
+  "d_ff": 2048,
+  "dropout": 0.1,
+  "learning_rate": 1.0,
+  "batch_size": 16,
+  "eval_batch_size": 16,
+  "max_epochs": 100,
+  "patience": 10,
+  "warmup": 1000,
+  "max_tgt_len": 256,
+  "data_sha256": {
+    "train": "fb4097f6ac956a03e484319898db0dafc7283c135cd7888f803ad26a5a253419",
+    "dev": "c74393fb5d1547d51ddda175830892ca62a7efa2d93291b21a35cb21bfee612e",
+    "test": "4b677028d6db5e1dab74d727d88b719454da60cfeaba681d9ee401fc83b04c77"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "task": "phomt",
+  "seed": 42,
+  "d_model": 512,
+  "head": 8,
+  "layers": 3,
+  "d_ff": 2048,
+  "dropout": 0.1,
+  "learning_rate": 1.0,
+  "batch_size": 32,
+  "eval_batch_size": 32,
+  "max_epochs": 50,
+  "patience": 5,
+  "warmup": 4000,
+  "max_tgt_len": 256,
+  "evaluation": {
+    "tokenization": "lowercase whitespace; target truncated to 254 tokens plus BOS/EOS",
+    "bleu": "corpus BLEU, smoothing method1, scale 0-1",
+    "meteor": "NLTK exact token alignment; no stemming or synonyms"
+  },
+  "data_sha256": {
+    "train": "f643c83f1ce3c9781eb5e03ed3ea56406abd4d877fde965d60c0a213d3906cba",
+    "dev": "fceab11b93c92167887c90f22ccc2f08c9ac8cb1c7786decc544ae90de1c23f9",
+    "test": "1c63903af344ead37b85e2a51487e71bf44c0ceed7797b5979a9551282d83d1a"
+  }
+}

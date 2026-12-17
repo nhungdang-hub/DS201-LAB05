@@ -1,0 +1,77 @@
+{
+  "train": {
+    "samples": 20000,
+    "lengths": {
+      "english": {
+        "min_tokens": 3,
+        "max_tokens": 164,
+        "mean_tokens": 19.79435,
+        "truncated_samples": 0,
+        "unknown_tokens": 7334,
+        "tokens_after_truncation": 395887,
+        "unknown_rate": 0.01852548833379222
+      },
+      "vietnamese": {
+        "min_tokens": 3,
+        "max_tokens": 179,
+        "mean_tokens": 23.7577,
+        "truncated_samples": 0,
+        "unknown_tokens": 2749,
+        "tokens_after_truncation": 475154,
+        "unknown_rate": 0.00578549270341826
+      }
+    },
+    "labels": {},
+    "invalid_bio_transitions": 0
+  },
+  "dev": {
+    "samples": 2000,
+    "lengths": {
+      "english": {
+        "min_tokens": 3,
+        "max_tokens": 154,
+        "mean_tokens": 20.0085,
+        "truncated_samples": 0,
+        "unknown_tokens": 2956,
+        "tokens_after_truncation": 40017,
+        "unknown_rate": 0.07386860584251694
+      },
+      "vietnamese": {
+        "min_tokens": 3,
+        "max_tokens": 184,
+        "mean_tokens": 25.032,
+        "truncated_samples": 0,
+        "unknown_tokens": 1148,
+        "tokens_after_truncation": 50064,
+        "unknown_rate": 0.022930648769574943
+      }
+    },
+    "labels": {},
+    "invalid_bio_transitions": 0
+  },
+  "test": {
+    "samples": 2000,
+    "lengths": {
+      "english": {
+        "min_tokens": 3,
+        "max_tokens": 88,
+        "mean_tokens": 22.6235,
+        "truncated_samples": 0,
+        "unknown_tokens": 3012,
+        "tokens_after_truncation": 45247,
+        "unknown_rate": 0.06656794925630428
+      },
+      "vietnamese": {
+        "min_tokens": 3,
+        "max_tokens": 130,
+        "mean_tokens": 28.7935,
+        "truncated_samples": 0,
+        "unknown_tokens": 1007,
+        "tokens_after_truncation": 57587,
+        "unknown_rate": 0.017486585514091723
+      }
+    },
+    "labels": {},
+    "invalid_bio_transitions": 0
+  }
+}

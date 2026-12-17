@@ -1,0 +1,21 @@
+{
+  "task": "viocd",
+  "seed": 42,
+  "d_model": 512,
+  "head": 8,
+  "layers": 3,
+  "d_ff": 2048,
+  "dropout": 0.1,
+  "learning_rate": 1.0,
+  "batch_size": 16,
+  "eval_batch_size": 16,
+  "max_epochs": 100,
+  "patience": 10,
+  "warmup": 1000,
+  "max_tgt_len": 256,
+  "data_sha256": {
+    "train": "81b76c0620a384bbdd29a0323e534bcb7a31c8e393feefd2812b0b35b91c9b27",
+    "dev": "7fdd04077835b05894cc032f4874e72adb3a5ec217476b3695eb61bdb589d2c4",
+    "test": "3aa3549d77e6489da9b5bbce7daad4865126af612a61305fd2d3ae0d21a5d431"
+  }
+}

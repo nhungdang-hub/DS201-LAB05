@@ -1,0 +1,115 @@
+{
+  "train": {
+    "samples": 5027,
+    "lengths": {
+      "text": {
+        "min_tokens": 7,
+        "max_tokens": 186,
+        "mean_tokens": 33.328227571115974,
+        "truncated_samples": 0,
+        "unknown_tokens": 0,
+        "tokens_after_truncation": 167541,
+        "unknown_rate": 0.0
+      }
+    },
+    "labels": {
+      "O": 129379,
+      "B-ORGANIZATION": 1137,
+      "I-ORGANIZATION": 4818,
+      "B-SYMPTOM_AND_DISEASE": 1439,
+      "I-SYMPTOM_AND_DISEASE": 2270,
+      "B-LOCATION": 5398,
+      "I-LOCATION": 12309,
+      "B-DATE": 2549,
+      "B-PATIENT_ID": 3240,
+      "B-AGE": 682,
+      "B-NAME": 349,
+      "I-DATE": 2500,
+      "B-JOB": 205,
+      "I-JOB": 318,
+      "B-TRANSPORTATION": 226,
+      "B-GENDER": 542,
+      "I-GENDER": 14,
+      "I-TRANSPORTATION": 69,
+      "I-NAME": 80,
+      "I-AGE": 2,
+      "I-PATIENT_ID": 15
+    },
+    "invalid_bio_transitions": 0
+  },
+  "dev": {
+    "samples": 2000,
+    "lengths": {
+      "text": {
+        "min_tokens": 7,
+        "max_tokens": 182,
+        "mean_tokens": 35.6625,
+        "truncated_samples": 0,
+        "unknown_tokens": 823,
+        "tokens_after_truncation": 71325,
+        "unknown_rate": 0.011538731160182265
+      }
+    },
+    "labels": {
+      "O": 51714,
+      "B-ORGANIZATION": 551,
+      "I-ORGANIZATION": 2630,
+      "B-DATE": 1103,
+      "B-SYMPTOM_AND_DISEASE": 766,
+      "I-SYMPTOM_AND_DISEASE": 1464,
+      "B-PATIENT_ID": 1276,
+      "B-GENDER": 277,
+      "B-AGE": 361,
+      "B-JOB": 132,
+      "I-JOB": 209,
+      "B-LOCATION": 2737,
+      "I-LOCATION": 6626,
+      "B-NAME": 188,
+      "I-NAME": 52,
+      "I-DATE": 1118,
+      "B-TRANSPORTATION": 87,
+      "I-GENDER": 2,
+      "I-TRANSPORTATION": 25,
+      "I-PATIENT_ID": 7
+    },
+    "invalid_bio_transitions": 0
+  },
+  "test": {
+    "samples": 3000,
+    "lengths": {
+      "text": {
+        "min_tokens": 8,
+        "max_tokens": 185,
+        "mean_tokens": 36.118,
+        "truncated_samples": 0,
+        "unknown_tokens": 1487,
+        "tokens_after_truncation": 108354,
+        "unknown_rate": 0.013723535817782453
+      }
+    },
+    "labels": {
+      "O": 77773,
+      "B-DATE": 1654,
+      "I-DATE": 1752,
+      "B-NAME": 318,
+      "B-AGE": 582,
+      "B-LOCATION": 4441,
+      "I-LOCATION": 10729,
+      "B-JOB": 173,
+      "I-JOB": 347,
+      "B-ORGANIZATION": 771,
+      "I-ORGANIZATION": 3672,
+      "B-PATIENT_ID": 2005,
+      "B-SYMPTOM_AND_DISEASE": 1136,
+      "I-SYMPTOM_AND_DISEASE": 2156,
+      "B-GENDER": 462,
+      "B-TRANSPORTATION": 193,
+      "I-TRANSPORTATION": 72,
+      "I-NAME": 84,
+      "I-PATIENT_ID": 27,
+      "I-AGE": 6,
+      "I-GENDER": 1
+    },
+    "invalid_bio_transitions": 0
+  }
+}

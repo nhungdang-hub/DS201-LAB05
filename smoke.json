@@ -1,0 +1,20 @@
+{
+  "UIT-ViOCD": {
+    "initial_loss": 1.2302069664001465,
+    "final_loss": 0.0006489409133791924,
+    "steps": 40,
+    "d_model": 32
+  },
+  "PhoNER": {
+    "initial_loss": 3.1107332706451416,
+    "final_loss": 0.24270638823509216,
+    "steps": 40,
+    "d_model": 32
+  },
+  "PhoMT": {
+    "initial_loss": 8.55958080291748,
+    "final_loss": 0.014013472944498062,
+    "steps": 40,
+    "d_model": 32
+  }
+}

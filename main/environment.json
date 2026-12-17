@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "tasks": [
+    "viocd",
+    "phoner",
+    "phomt"
+  ],
+  "student_id": "24521280"
+}

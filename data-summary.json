@@ -1,0 +1,122 @@
+{
+  "UIT-ViOCD": {
+    "train": {
+      "samples": 4387,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          26
+        ],
+        "label": [
+          2
+        ]
+      }
+    },
+    "dev": {
+      "samples": 548,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          96
+        ],
+        "label": [
+          2
+        ]
+      }
+    },
+    "test": {
+      "samples": 549,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          256
+        ],
+        "label": [
+          2
+        ]
+      }
+    }
+  },
+  "PhoNER": {
+    "train": {
+      "samples": 5027,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          27
+        ],
+        "label": [
+          2,
+          27
+        ]
+      }
+    },
+    "dev": {
+      "samples": 2000,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          41
+        ],
+        "label": [
+          2,
+          41
+        ]
+      }
+    },
+    "test": {
+      "samples": 3000,
+      "batch_shapes": {
+        "input_ids": [
+          2,
+          57
+        ],
+        "label": [
+          2,
+          57
+        ]
+      }
+    }
+  },
+  "PhoMT": {
+    "train": {
+      "samples": 20000,
+      "batch_shapes": {
+        "english": [
+          2,
+          11
+        ],
+        "vietnamese": [
+          2,
+          13
+        ]
+      }
+    },
+    "dev": {
+      "samples": 2000,
+      "batch_shapes": {
+        "english": [
+          2,
+          42
+        ],
+        "vietnamese": [
+          2,
+          43
+        ]
+      }
+    },
+    "test": {
+      "samples": 2000,
+      "batch_shapes": {
+        "english": [
+          2,
+          21
+        ],
+        "vietnamese": [
+          2,
+          25
+        ]
+      }
+    }
+  }
+}
